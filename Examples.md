@@ -31,8 +31,6 @@ div_E2, abs_div_E2, max_abs_max_div_E2 = particle2.divergence_E(dEx_dx2, dEy_dy2
 particle1.figure_Div_E(X1, Y1, Ex1, Ey1, div_E1, max_abs_max_div_E1)
 # particle2.figure_Div_E(X2, Y2, Ex2, Ey2, div_E2, max_abs_max_div_E2)
 
-Example2
-![View 3D Divergence Example](https://github.com/jehiguera/Maxwell_Equations/blob/main/figures/Example_divergencia2_3D.png)
 
 
 
