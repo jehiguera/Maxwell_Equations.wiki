@@ -33,10 +33,3 @@ particle1.figure_Div_E(X1, Y1, Ex1, Ey1, div_E1, max_abs_max_div_E1)
 # particle2.figure_Div_E(X2, Y2, Ex2, Ey2, div_E2, max_abs_max_div_E2)
 
 
-![3D Field Plot](https://github.com/jehiguera/Maxwell_Equations/raw/main/figures/example_divergence_3D.png)
-
-
-#8 Generates a 3D representation of electric field and divergence
-particle1.figure_Div_E_3D(X1, Y1, div_E1, max_abs_max_div_E1)
-
-particle1.figure_Div_E_3D_vectors(X1,Y1,Ex1,Ey1,div_E1,max_abs_max_div_E1)
