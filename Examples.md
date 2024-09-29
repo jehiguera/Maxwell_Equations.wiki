@@ -1,6 +1,6 @@
 # Example1
 
-![2D Field Plot](./images/example_divergence_2D.png)
+![2D Field Plot](./figures/example_divergence_2D.png)
 ```python
 # 1. Define an instance of Gauss object with an initial Electric field E0. By default E0 = 1V/m
 particle1 = Gauss()
@@ -31,7 +31,7 @@ particle1.figure_Div_E(X1, Y1, Ex1, Ey1, div_E1, max_abs_max_div_E1)
 # particle2.figure_Div_E(X2, Y2, Ex2, Ey2, div_E2, max_abs_max_div_E2)
 
 Example2
-![3D Field Plot](./images/example_divergence_3D.png)
+![3D Field Plot](./figures/example_divergence_3D.png)
 
 #8 Generates a 3D representation of electric field and divergence
 particle1.figure_Div_E_3D(X1, Y1, div_E1, max_abs_max_div_E1)
