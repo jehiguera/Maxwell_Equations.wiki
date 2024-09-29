@@ -1,6 +1,6 @@
 # Example1
 
-!https://github.com/jehiguera/Maxwell_Equations/raw/main/figures/example_2D_plot.png
+https://github.com/jehiguera/Maxwell_Equations/raw/main/figures/example_2D_plot.png
 ```python
 # 1. Define an instance of Gauss object with an initial Electric field E0. By default E0 = 1V/m
 particle1 = Gauss()
